@@ -25,7 +25,7 @@ export class ApiWeather {
 
   GetWeatherStats() {
 
-    this.weatherService.getJSON(`http://api.weatherapi.com/v1/current.json?key=6fed8bb1bfd24dc090a115944231504&q=${this.city_name}&aqi=no`  
+    this.weatherService.getJSON(`https://api.weatherapi.com/v1/current.json?key=6fed8bb1bfd24dc090a115944231504&q=${this.city_name}&aqi=no`  
     ).subscribe({
       next:(data)=>{
         //console.log(data)
