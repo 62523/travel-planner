@@ -1,0 +1,35 @@
+<div class="row justify-content-center align-items-center g-2 m-3">
+    <div class="col-6">
+
+        <div class="card border-secondary">
+            <div class="card-body">
+                <div class="mb-3">
+                    <label for="city" class="form-label">Wpisz miasto</label>
+                    <input [(ngModel)]="city_name" type="text" class="form-control w-50" id="city" />
+                </div>
+
+                <button (click)="GetWeatherStats()" type="button" class="btn btn-secondary">
+                    Sprawdź pogodę
+                </button>
+
+
+            </div>
+        </div>
+
+    </div>
+
+    <div class="col-6">
+        @if(showInfoModule){
+        <div class="card border-success">
+            <div class="card-body">
+                <h4 class="card-title">{{weatherModel?.cityName}}</h4>
+                <p class="card-text">{{weatherModel?.temperature}} &deg;C</p>
+                <img [src]="weatherModel?.icon" alt="weather_icon">
+                <p class="card-text">{{weatherModel?.text}}</p>
+            </div>
+        </div>
+        }
+
+
+    </div>
+</div>

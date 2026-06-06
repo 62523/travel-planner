@@ -1,0 +1,54 @@
+<div class="calendar-toolbar">
+
+    <button class="nav-btn" (click)="previousMonth()">
+        ◀
+    </button>
+
+    <div class="month-title">
+        {{currentMonth}} {{currentYear}}
+    </div>
+
+    <button class="nav-btn" (click)="nextMonth()">
+        ▶
+    </button>
+
+</div>
+
+<div class="weekdays">
+    <div>Pon</div>
+    <div>Wt</div>
+    <div>Śr</div>
+    <div>Czw</div>
+    <div>Pt</div>
+    <div>Sob</div>
+    <div>Nd</div>
+</div>
+<div class="calendar">
+
+    @for(day of days; track day){
+
+    <div class="day" (click)="selectDay(day)" [class.selected]="selectedDay === day">
+
+        <div class="day-number">
+            {{day}}
+        </div>
+
+        @for(trip of getTripsForDay(day); track trip.id){
+
+        <div class="trip">
+
+            <strong>{{trip.city}}</strong>
+
+            <div>{{trip.country}}</div>
+
+            <div>{{trip.weather}}</div>
+
+        </div>
+
+        }
+
+    </div>
+
+    }
+
+</div>

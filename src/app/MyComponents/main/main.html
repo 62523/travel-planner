@@ -1,0 +1,46 @@
+<nav class="navbar navbar-expand-sm navbar-blue bg-blue">
+    <div class="container">
+        <a class="navbar-brand" routerLink=""><svg xmlns="http://www.w3.org/2000/svg" height="24px"
+                viewBox="0 -960 960 960" width="24px" fill="#e3e3e3">
+                <path
+                    d="M200-80q-33 0-56.5-23.5T120-160v-560q0-33 23.5-56.5T200-800h40v-80h80v80h320v-80h80v80h40q33 0 56.5 23.5T840-720v255l-80 80v-175H200v400h248l80 80H200Zm0-560h560v-80H200v80Zm0 0v-80 80ZM662-60 520-202l56-56 85 85 170-170 56 57L662-60Z" />
+            </svg></a>
+        <button class="navbar-toggler d-lg-none" type="button" data-bs-toggle="collapse"
+            data-bs-target="#collapsibleNavId" aria-controls="collapsibleNavId" aria-expanded="false"
+            aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="collapsibleNavId">
+            <ul class="navbar-nav me-auto mt-2 mt-lg-0">
+                <li class="nav-item">
+                    <a class="nav-link" routerLink="home">O aplikacji</a>
+                </li>
+
+
+                <li class="nav-item">
+                    <a class="nav-link" routerLink="apiWeather">Pogoda</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" routerLink="crud">Kalendarz</a>
+                </li>
+
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<div class="row justify-content-center align-items-center g-2 my-3">
+    <div class="col-1"></div>
+    <div class="col-10">
+
+        <div class="card border-secondary shadow">
+            <div class="card-body">
+                <h4 class="card-title">Travel Planner</h4>
+                <router-outlet />
+            </div>
+        </div>
+
+    </div>
+    <div class="col-1"></div>
+</div>

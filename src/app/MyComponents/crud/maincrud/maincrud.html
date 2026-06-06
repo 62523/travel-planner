@@ -1,0 +1,19 @@
+<app-travel-calendar [trips]="(tasks$ | async) ?? []" (daySelected)="selectedDay = $event"
+    (tripSelected)="onTripSelected($event)">
+</app-travel-calendar>
+
+@if(selectedDay){
+
+<div class="card border-secondary m-2 shadow mt-3">
+    <div class="card-body">
+
+        <h4>Podróż - dzień {{selectedDay}}</h4>
+
+        <app-task-form [task]="selectedTask" [selectedDay]="selectedDay" (saved)="onSaved()" (cancel)="onCancel()"
+            (deleted)="delete($event)">
+        </app-task-form>
+
+    </div>
+</div>
+
+}

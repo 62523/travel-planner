@@ -1,0 +1,52 @@
+<form [formGroup]="form" (ngSubmit)="submit()">
+
+    <h5>{{ editingId ? 'Edytuj podróż' : 'Nowa podróż' }}</h5>
+
+    <div class="m-2">
+        <label>Kraj</label>
+        <input class="form-control" formControlName="country" placeholder="np. Polska">
+    </div>
+
+    <div class="m-2">
+        <label>Miasto</label>
+        <input class="form-control" formControlName="city" placeholder="np. Warszawa">
+    </div>
+
+    <div class="m-2">
+        <label>Data podróży</label>
+        <input type="date" class="form-control" formControlName="date">
+    </div>
+
+    <div class="m-2">
+        <label>Koszt wycieczki (PLN)</label>
+        <input type="number" class="form-control" formControlName="cost">
+    </div>
+
+    <div class="m-2">
+        <button type="button" class="btn btn-info" (click)="loadWeather()">
+            Pobierz pogodę
+        </button>
+    </div>
+
+    <div class="m-2">
+        <label>Pogoda</label>
+        <input class="form-control" formControlName="weather" readonly>
+    </div>
+
+    <button type="submit" class="btn btn-primary w-25 m-2">
+        {{ editingId ? 'Aktualizuj' : 'Dodaj podróż' }}
+    </button>
+
+    @if(editingId){
+
+    <button (click)="reset()" type="button" class="btn btn-secondary w-25 m-2">
+        Anuluj
+    </button>
+
+    <button (click)="deleteTrip()" type="button" class="btn btn-danger w-25 m-2">
+        Usuń
+    </button>
+
+    }
+
+</form>
