@@ -94,11 +94,20 @@
 @media (max-width: 768px){
 
     .calendar{
-        grid-template-columns: 1fr;
+        display:flex;
+        flex-direction:column;
+        width:100%;
     }
 
     .day{
-        min-height: 80px;
+        width:100%;
+        min-height:80px;
+        box-sizing:border-box;
+    }
+
+    .trip{
+        width:100%;
+        box-sizing:border-box;
     }
 
 }
