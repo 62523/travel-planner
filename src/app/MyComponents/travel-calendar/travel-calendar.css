@@ -90,3 +90,15 @@
 .calendar {
     min-width: 900px;
 }
+
+@media (max-width: 768px){
+
+    .calendar{
+        grid-template-columns: 1fr;
+    }
+
+    .day{
+        min-height: 80px;
+    }
+
+}
