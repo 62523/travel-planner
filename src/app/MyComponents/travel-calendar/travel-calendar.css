@@ -83,3 +83,10 @@
 .nav-btn:hover{
     opacity:0.9;
 }
+.calendar-wrapper {
+    overflow-x: auto;
+}
+
+.calendar {
+    min-width: 900px;
+}
